@@ -1,0 +1,9 @@
+﻿venv_sagemaker/
+.venv/
+__pycache__/
+*.pyc
+model.joblib
+model.tar.gz
+creditcard.csv
+train.csv
+test.csv

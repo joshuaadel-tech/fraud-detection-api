@@ -1,0 +1,12 @@
+Dataset CSV (Kaggle)
+      ↓
+S3 Bucket
+      ↓
+SageMaker Training Job (XGBoost)
+      ↓
+SageMaker Endpoint
+      ↓
+Lambda Function
+      ↓
+API Gateway (REST API)
+
